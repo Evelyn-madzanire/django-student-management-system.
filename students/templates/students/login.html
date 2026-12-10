@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+
+<body>
+
+    <h1>Student Management System</h1>
+
+    <h2>Login</h2>
+{% if form.errors %}
+    <p style="color: red;">Username or password is incorrect.</p>
+{% endif %}
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Username:</label>
+        <input type="text" name="username">
+
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password">
+
+        <br><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+</body>
+</html>

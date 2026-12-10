@@ -1,0 +1,8 @@
+django_venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+*.sqlite3
+.env
+school_project/staticfiles/
+*.zip
